@@ -57,8 +57,8 @@ The dataset contains:
 red-hydra-network-analysis/
 ├── README.md
 ├── R/
-│   ├── red_hydra_analysis.R
-│   └── project_functions.R
+│   ├── red-hydra-analysis.R
+│   └── project-functions.R
 ├── data/
 │   ├── locations.csv
 │   ├── connections.csv
@@ -87,7 +87,7 @@ install.packages(c("igraph", "collections"))
 From the repository root, execute:
 
 ```bash
-Rscript R/red_hydra_analysis.R
+Rscript R/red-hydra-analysis.R
 ```
 
 The script validates the input datasets, executes the analyses and generates the figures in the `results/` directory.
@@ -104,5 +104,16 @@ The script validates the input datasets, executes the analyses and generates the
 
 Originally developed as a collaborative university coursework project.
 
-This repository presents the project code, computational methods and analysis in a reproducible format.
+The helper functions in `R/project-functions.R` are starter code provided by the course instructor and are not the project group’s own work.
 
+### My contribution
+
+I was responsible for the burst-warning scenario, the main result and the conclusions of this group project:
+
+- **Risk threshold:** set the closure limit at `risk >= 0.50`, inside the gap in the data between 37 connections at 0.45 or below and 4 critical ones at 0.70 or above.
+- **Network disruption:** closed the 4 critical connections on a copy of the network and checked reachability, which showed that `W23` becomes isolated.
+- **Rerouting:** compared the route for event `E006` before and after the closures. It changes to `W03 → W05 → W12 → W13 → W11`, and transit time rises from 16 to 29 minutes (+13).
+- **Limitations:** the model assumes a static set of events and compares route capacity with event load, without simulating the hydraulics.
+The helper functions in `R/project-functions.R` are starter code provided by the course instructor and are not the project group’s own work.
+
+**My contribution:** [describe the parts you worked on]
