@@ -116,4 +116,4 @@ I was responsible for the burst-warning scenario, the main result and the conclu
 - **Limitations:** the model assumes a static set of events and compares route capacity with event load, without simulating the hydraulics.
 The helper functions in `R/project-functions.R` are starter code provided by the course instructor and are not the project group’s own work.
 
-**My contribution:** [describe the parts you worked on]
+
