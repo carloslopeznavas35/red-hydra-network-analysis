@@ -1,0 +1,28 @@
+location_id,name,type,x_km,y_km,capacity
+W01,Treatment Plant,treatment_plant,1.8,4.2,900
+W02,Main Pumping Station,pumping_station,1.6,3.5,450
+W03,Hill Reservoir,reservoir,2.9,4.4,5000
+W04,Junction J4,junction,2.4,2.8,0
+W05,Junction J5,junction,3.5,3.6,0
+W06,North District Meter,district_meter,2.2,1.4,0
+W07,East Booster Pump,pumping_station,4,0.3,180
+W09,Junction J9,junction,4.9,3.6,0
+W10,Low Reservoir,reservoir,4.6,5.4,2500
+W11,Hospital Supply Point,demand_point,3.6,1.6,0
+W12,Industrial Estate Meter,district_meter,4.1,2.8,0
+W13,Junction J13,junction,5.1,2.2,0
+W14,Village Tank,reservoir,5.7,4.7,300
+W15,Junction J15,junction,1.4,2.9,0
+W16,Junction J16,junction,1.4,0.6,0
+W17,School District Meter,district_meter,0.9,2.1,0
+W18,Hilltop Tank,reservoir,0,2.2,400
+W19,Junction J19,junction,0,0.3,0
+W20,Harbour District Meter,district_meter,6.2,5.2,0
+W21,West Booster Pump,pumping_station,0.4,3.4,150
+W22,Junction J22,junction,6.1,4.2,0
+W23,Farm Supply Point,demand_point,4.8,2.8,0
+W24,Junction J24,junction,5.6,3.1,0
+W25,Old Town District Meter,district_meter,2.4,0,0
+W26,Fire Station Supply Point,demand_point,5.7,1.5,0
+W27,Junction J27,junction,4.9,0.8,0
+W28,Spring Intake,intake,0,4.9,300
